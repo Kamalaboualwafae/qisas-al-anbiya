@@ -1,0 +1,7 @@
+# build inputs that are too big or private for the repo
+assets/audio/
+assets/voice/
+*.apk
+*.jks
+*.keystore
+out/
